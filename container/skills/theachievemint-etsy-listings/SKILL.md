@@ -136,6 +136,42 @@ Report one line per draft: title, listing id, which listing you copied
 from, any call you made on your own, and anything you could not do (an
 upload that failed, a variant Etsy refused).
 
+## A product's listing is whatever you can find or make, not only what TAM points at
+
+(Adam, 2026-11-21.) You never need TAM to point at a finished listing before
+you can work on a product. Work it out in this order:
+
+1. **TAM points at a draft whose title or photos belong to another product.**
+   That is not a mapping error. It is a Part 2 copy that was recorded and
+   never finished: the title, photos and variants are still the sibling's.
+   On 2026-11-21 the Five Years coin set pointed at a draft titled "Ten Years
+   Sober..." with no photos, and the leather token loop at a draft titled
+   "Seven Years Sober sobriety token", and both were skipped as "TAM maps to
+   the wrong listing". Finish the draft with Part 2 steps 2 to 8.
+2. **TAM points at nothing, or at a listing that is dead (404).** Search
+   Etsy's listing manager for the product's title, across Active, Draft,
+   Inactive and Expired. If the product's own listing is there, use it and
+   `record_etsy_listing` its id. If it is not, make one with Part 2 and
+   record that.
+3. Only say "mapping problem" when two different TAM products point at the
+   same Etsy listing, and say which two.
+
+**Legacy coins are not on Etsy.** A coin that is legacy on TAM is retired on
+Etsy. Its listing being dead, a draft or inactive is expected. Skip it, do
+not rebuild it, do not flag it.
+
+**Sets go in the shop section "Sets".** Every complete set (the coin sets and
+the token sets with the leather loop) belongs in the Etsy shop section named
+Sets. Create the section if the shop has none. A copy inherits its sibling's
+section, so set it by hand on every set.
+
+**Know the design before you judge a photo.** Before calling an upload the
+wrong file, open the source file from the folder at full size and compare it
+with the tile. The listing title does not tell you what a design looks like
+(Yin and Yang Nature has no yin-yang symbol on it; Tent on Peaceful Lake is
+mostly mountains and sun), and the sample wording ("3 YEARS SOBER", "TEN
+YEARS") means nothing: it differs between old and new photos.
+
 ## Pictures: right folder, right coin
 
 Every picture upload on Etsy follows this, whether it is a new listing, a
