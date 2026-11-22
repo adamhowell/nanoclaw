@@ -147,6 +147,13 @@ nothing (trial two, 2026-09-02). Screenshot after each scroll.
 - Screenshot shows the desktop with no Chrome: Chrome crashed or was
   closed. host-browser's `/health` will say `chrome_connected: false`; the
   watchdog restarts it within a minute. Wait and screenshot again.
+  **Never open Chrome yourself**: not from the Dock, not from Spotlight,
+  not with `open`. The Mini runs one Chrome, the one the watchdog starts,
+  and it holds the Etsy sign-in. A Chrome you open comes up as a second
+  one with its own profile, signed out of everything or signed in apart
+  from the real one. (2026-11-22: a stray second Chrome had been running
+  for weeks while the real one sat signed out of Etsy.) If Chrome is
+  still missing after three minutes, tell Adam.
 - The click landed but nothing changed: the page was still loading, or
   something sits on top of the target. Screenshot, look for the overlay,
   and deal with that first.
