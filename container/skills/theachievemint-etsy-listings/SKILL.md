@@ -209,3 +209,29 @@ checked by count and by the success toast, never by looking at the photos.
 - Do not renew, deactivate, or delete listings.
 - Do not change prices on an existing listing unless the message asks.
 - Do not text Adam. Your reply here is the report.
+
+## Variation photos: link them again after every photo change
+
+(Adam, 2026-11-27.) Etsy links a photo to each option of a variation, so a
+buyer who picks "Coin, small stand" sees the stand. Deleting a photo deletes
+its link. The 11-16 photo replacement deleted every old photo, nobody linked
+the new ones, and the listings went out with no picture per option.
+
+So any time you delete or replace photos on a listing (new listing, sync,
+photo replacement), before Publish or Save:
+
+1. Open the variation (usually "With or without display case"; on tokens
+   the loop option). Turn on **Link photos to this variation** if it is off.
+2. Give every option its picture, by the photo's NAME, never its number
+   (the numbers differ between coin, token and set folders):
+   - "Coin only" / "Token only" / "Coins only" -> `NN-front` (sets: `NN-grid`)
+   - small stand / wooden stand / "one display and stand" -> `NN-small-display`
+     (sets: `NN-display`)
+   - 4 row / large display -> `NN-large-display` (sets: `NN-display`)
+   - "Token and loop" -> `NN-loop`
+   If an option has no matching photo, link the front and say so in the
+   report.
+3. Click Done, Publish, then screenshot the variation dialog again and check
+   each option shows the right thumbnail. Write it in the report or done
+   list row, e.g. "variation photos: only=front, small=small display,
+   4 row=large display".
