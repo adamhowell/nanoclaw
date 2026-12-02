@@ -126,6 +126,25 @@ inclusive. `{"days":7}` works in place of from/to (no `before` block).
 Individual orders: `POST $HWM_API_URL/tools/search_orders`, or the older
 `GET $HWM_API_URL/orders?days=7&limit=25`.
 
+### Packing slips: print them
+
+When Adam asks for slips for finished coins, ONE call prints them on the
+OfficeJet and marks them printed. Etsy receipt numbers and site order
+numbers both work. TAM draws each slip with the coin, every add-on pictured
+(stand, 4-row display, loop, gift bag, color) and the gift card first on a
+gift. Do not print slips any other way, and do not open Etsy for them.
+
+```bash
+curl -s -X POST "$HWM_API_URL/api/v1/orders/slips/print" \
+  -H "Authorization: Bearer $HWM_API_TOKEN" -H "Content-Type: application/json" \
+  -d '{"order_numbers":["4259354354","TAM-20261201-ABC123"]}'
+```
+
+The reply names the print job and the orders marked. A 502 with
+`not found` and a `missing` list means TAM doesn't know an order: nothing
+printed; say which. Which coins still need a slip: `search_orders` with
+`no_slip`.
+
 ---
 
 ## Every other number: the tools list
