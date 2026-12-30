@@ -39,6 +39,7 @@ shows a Stripe client secret. It stops there. Nothing is bought.
    Stripe have slow moments and one retry clears most of those.
 2. Reply with ONE line, plain text, no markdown:
    - pass: `✅ theachievemint checkout smoke passed after deploy abc1234 (7 steps, 58s)`
+   - skipped (the reply has a `skipped` field: the store is in vacation mode): `⏸️ theachievemint checkout smoke skipped after deploy abc1234: store is closed (vacation mode)`. Do not retry.
    - fail: `❌ theachievemint checkout smoke FAILED after deploy abc1234 at "add: token, engraving box left off": /cart/add answered 500` and add the first js_errors entry if there is one.
    Use the deploy sha from the message that asked you to run this; if
    there was none, leave it out.
